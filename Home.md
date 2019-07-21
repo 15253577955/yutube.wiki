@@ -1,1 +1,1 @@
-Welcome to the yutube wiki!
+这里有很多资源，欢迎访问
